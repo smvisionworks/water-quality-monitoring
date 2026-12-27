@@ -1,4 +1,4 @@
-# AquaSentinel
+# AquaSentinel: water quality monitoring
 
 An early-warning system for polluted mine water, built by team ICT Baddies for the MICT SETA hackathon in
 September 2026. Sensors watch the water, clear rules decide when there is a problem, and staff get an incident to
@@ -40,5 +40,5 @@ ESP32 sensors -> Firebase -> threshold rules -> incident -> AI-written report ->
 
 ## Team
 
-This was a group project. The [commit history](https://github.com/smvisionworks/ICTBADDIES/commits/main) shows who
+This was a group project. The [commit history](https://github.com/smvisionworks/water-quality-monitoring/commits/main) shows who
 committed what.
