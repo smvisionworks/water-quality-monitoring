@@ -25,8 +25,8 @@
 #include <HTTPClient.h>
 
 // --- WIFI CREDENTIALS --- put your real network name/password here
-const char* ssid     = "Student WI-FI";
-const char* password = "Stud3nt!@!";
+const char* ssid     = "YOUR_WIFI_NAME";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // --- AQUASENTINEL CLOUD FUNCTION ---
 const char* ingestUrl = "https://us-central1-aquasentinel-3db91.cloudfunctions.net/ingestReading";
